@@ -205,8 +205,6 @@ The main logic lives in `frontend/src/App.tsx`. Here is what happens when you us
 
 ### 5.5 Frontend Screenshots
 
-> Note: The images below are **placeholders**. Replace them with real screenshots later if you like.
-
 **Home / landing screen** (prompt input + Generate button):
 
 ![Home screen](docs/screenshots/ui-home.jpeg)
